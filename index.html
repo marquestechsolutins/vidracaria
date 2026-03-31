@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitrum Glass — Vidraçaria de Alto Padrão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CURSOR CUSTOM ── -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ── LOADER ── -->
+  <div class="page-loader" id="loader">
+    <div class="loader-glass">
+      <svg viewBox="0 0 80 80" class="loader-logo-svg">
+        <polygon points="40,5 75,65 5,65" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+        <polygon points="40,18 64,60 16,60" fill="none" stroke="rgba(201,169,110,0.4)" stroke-width="1"/>
+        <line x1="40" y1="5" x2="40" y2="65" stroke="rgba(201,169,110,0.25)" stroke-width="0.8"/>
+      </svg>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <svg viewBox="0 0 40 40" class="logo-icon">
+          <polygon points="20,2 38,34 2,34" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+          <polygon points="20,10 32,30 8,30" fill="rgba(201,169,110,0.15)" stroke="rgba(201,169,110,0.5)" stroke-width="0.8"/>
+        </svg>
+        <span class="logo-text">VITRUM <em>GLASS</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" class="nav-link">Serviços</a></li>
+        <li><a href="#differentials" class="nav-link">Diferenciais</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#testimonials" class="nav-link">Depoimentos</a></li>
+        <li><a href="#process" class="nav-link">Processo</a></li>
+        <li><a href="#contact" class="nav-cta">Orçamento</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Vidraçaria de Alto Padrão</p>
+      <h1 class="hero-title reveal-up delay-1">
+        Transformamos <em>vidro</em><br/>em arte e<br/>sofisticação
+      </h1>
+      <p class="hero-subtitle reveal-up delay-2">
+        Soluções em vidro temperado, laminado e jateado para residências,<br/>
+        estabelecimentos comerciais e projetos arquitetônicos exclusivos.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#contact" class="btn-primary">Solicitar Orçamento</a>
+        <a href="#portfolio" class="btn-ghost">Ver Portfólio</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Rolar</span>
+    </div>
+
+    <!-- floating badges -->
+    <div class="hero-badge badge-1 reveal-float">
+      <i class="fas fa-award"></i>
+      <div><strong>15+</strong><span>Anos de mercado</span></div>
+    </div>
+    <div class="hero-badge badge-2 reveal-float delay-1">
+      <i class="fas fa-star"></i>
+      <div><strong>2.800+</strong><span>Projetos realizados</span></div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-track">
+    <div class="marquee-inner">
+      <span>Vidro Temperado</span><i class="fas fa-gem"></i>
+      <span>Box de Banheiro</span><i class="fas fa-gem"></i>
+      <span>Fachadas em Vidro</span><i class="fas fa-gem"></i>
+      <span>Espelhos Decorativos</span><i class="fas fa-gem"></i>
+      <span>Guarda-Corpos</span><i class="fas fa-gem"></i>
+      <span>Vidro Jateado</span><i class="fas fa-gem"></i>
+      <span>Portas de Vidro</span><i class="fas fa-gem"></i>
+      <span>Coberturas em Vidro</span><i class="fas fa-gem"></i>
+      <!-- duplicate -->
+      <span>Vidro Temperado</span><i class="fas fa-gem"></i>
+      <span>Box de Banheiro</span><i class="fas fa-gem"></i>
+      <span>Fachadas em Vidro</span><i class="fas fa-gem"></i>
+      <span>Espelhos Decorativos</span><i class="fas fa-gem"></i>
+      <span>Guarda-Corpos</span><i class="fas fa-gem"></i>
+      <span>Vidro Jateado</span><i class="fas fa-gem"></i>
+      <span>Portas de Vidro</span><i class="fas fa-gem"></i>
+      <span>Coberturas em Vidro</span><i class="fas fa-gem"></i>
+    </div>
+  </div>
+
+  <!-- ── SERVICES ── -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">O que oferecemos</p>
+        <h2 class="section-title">Nossos <em>Serviços</em></h2>
+        <p class="section-desc">Do projeto à instalação, entregamos excelência em cada detalhe.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card" data-index="0">
+          <div class="service-icon-wrap">
+            <i class="fas fa-shower"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Box de Banheiro</h3>
+          <p>Box em vidro temperado com perfis em aço inox, abertura de abrir, de correr ou articulado. Design clean e moderno.</p>
+          <span class="service-num">01</span>
+        </div>
+
+        <div class="service-card" data-index="1">
+          <div class="service-icon-wrap">
+            <i class="fas fa-building"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Fachadas e Sacadas</h3>
+          <p>Fechamentos e guarda-corpos em vidro temperado ou laminado para fachadas residenciais e comerciais de alto impacto.</p>
+          <span class="service-num">02</span>
+        </div>
+
+        <div class="service-card" data-index="2">
+          <div class="service-icon-wrap">
+            <i class="fas fa-door-open"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Portas e Janelas</h3>
+          <p>Portas pivotantes, de correr e janelas em vidro temperado com acabamento em aço inox escovado ou anodizado.</p>
+          <span class="service-num">03</span>
+        </div>
+
+        <div class="service-card" data-index="3">
+          <div class="service-icon-wrap">
+            <i class="fas fa-cloud-sun"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Coberturas em Vidro</h3>
+          <p>Telhados e coberturas em vidro laminado para pergolados, área de lazer e ambientes gourmet com proteção UV.</p>
+          <span class="service-num">04</span>
+        </div>
+
+        <div class="service-card" data-index="4">
+          <div class="service-icon-wrap">
+            <i class="fas fa-expand-arrows-alt"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Espelhos Decorativos</h3>
+          <p>Espelhos com corte preciso, lapidação diamond e instalação profissional. Do clássico ao contemporâneo.</p>
+          <span class="service-num">05</span>
+        </div>
+
+        <div class="service-card" data-index="5">
+          <div class="service-icon-wrap">
+            <i class="fas fa-palette"></i>
+            <div class="service-glow"></div>
+          </div>
+          <h3>Vidro Jateado e Impresso</h3>
+          <p>Vidros com texturas exclusivas, jateamento artístico e impressão digital para privacidade com estilo.</p>
+          <span class="service-num">06</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DIFFERENTIALS ── -->
+  <section class="section differentials" id="differentials">
+    <div class="diff-bg-lines"></div>
+    <div class="container">
+      <div class="diff-layout">
+        <div class="diff-text">
+          <p class="section-eyebrow">Por que nos escolher</p>
+          <h2 class="section-title">Nossa <em>Excelência</em></h2>
+          <p class="diff-lead">
+            Cada projeto é único. Por isso, unimos tecnologia de ponta, materiais premium e uma equipe especializada para superar suas expectativas.
+          </p>
+          <div class="diff-items">
+            <div class="diff-item">
+              <div class="diff-icon"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <h4>Garantia Estendida</h4>
+                <p>5 anos de garantia em mão de obra e materiais. Sua tranquilidade é prioridade.</p>
+              </div>
+            </div>
+            <div class="diff-item">
+              <div class="diff-icon"><i class="fas fa-ruler-combined"></i></div>
+              <div>
+                <h4>Medição Técnica Precisa</h4>
+                <p>Profissionais certificados visitam seu espaço e garantem medidas perfeitas.</p>
+              </div>
+            </div>
+            <div class="diff-item">
+              <div class="diff-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Prazo Garantido</h4>
+                <p>Comprometimento total com os prazos combinados, sem surpresas.</p>
+              </div>
+            </div>
+            <div class="diff-item">
+              <div class="diff-icon"><i class="fas fa-tools"></i></div>
+              <div>
+                <h4>Instalação Profissional</h4>
+                <p>Equipe técnica treinada com os melhores equipamentos do mercado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="diff-visual">
+          <div class="diff-glass-card">
+            <div class="diff-stat">
+              <span class="counter" data-target="15">0</span><sup>+</sup>
+              <p>Anos de Experiência</p>
+            </div>
+            <div class="diff-divider"></div>
+            <div class="diff-stat">
+              <span class="counter" data-target="2800">0</span><sup>+</sup>
+              <p>Projetos Entregues</p>
+            </div>
+            <div class="diff-divider"></div>
+            <div class="diff-stat">
+              <span class="counter" data-target="98">0</span><sup>%</sup>
+              <p>Satisfação dos Clientes</p>
+            </div>
+            <div class="diff-divider"></div>
+            <div class="diff-stat">
+              <span class="counter" data-target="50">0</span><sup>+</sup>
+              <p>Parceiros Arquitetos</p>
+            </div>
+          </div>
+          <div class="diff-prism diff-prism-1"></div>
+          <div class="diff-prism diff-prism-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nossos projetos</p>
+        <h2 class="section-title">Portfólio <em>Selecionado</em></h2>
+        <p class="section-desc">Uma curadoria dos nossos trabalhos mais sofisticados.</p>
+      </div>
+
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="residencial">Residencial</button>
+        <button class="filter-btn" data-filter="comercial">Comercial</button>
+        <button class="filter-btn" data-filter="decorativo">Decorativo</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-cat="residencial">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a2a3a 0%, #2d4a5c 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-shower portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Box Infinity Premium</h4>
+            <span>Residencial — São Paulo</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item large" data-cat="comercial">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #0d1f2d 0%, #1a3a4a 60%, #2a5066 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-building portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Fachada Corporativa Torre B</h4>
+            <span>Comercial — Rio de Janeiro</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="decorativo">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1e1a2e 0%, #3a2d50 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-expand-arrows-alt portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Espelho Bisotado Clássico</h4>
+            <span>Decorativo — Campinas</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="residencial">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a2e1a 0%, #2d502d 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-cloud-sun portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Cobertura Área Gourmet</h4>
+            <span>Residencial — Alphaville</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item large" data-cat="residencial">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #2e1a1a 0%, #503030 60%, #6a4040 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-door-open portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Porta Pivotante Luxo</h4>
+            <span>Residencial — Jardins</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="comercial">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a1e2e 0%, #2d3050 100%)">
+            <div class="portfolio-overlay">
+              <div class="portfolio-glass-effect"></div>
+              <i class="fas fa-palette portfolio-icon"></i>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Divisória Jateada Corporativa</h4>
+            <span>Comercial — Brasília</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">O que dizem sobre nós</p>
+        <h2 class="section-title">Depoimentos <em>Reais</em></h2>
+      </div>
+
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"Contratei a Vitrum Glass para o box do meu banheiro e a experiência foi impecável. O acabamento ficou melhor do que esperava e a instalação foi perfeita."</p>
+            <div class="test-author">
+              <div class="test-avatar" style="background: linear-gradient(135deg,#C9A96E,#8B6914)">AM</div>
+              <div>
+                <strong>Ana Monteiro</strong>
+                <span>Arquiteta de Interiores</span>
+              </div>
+              <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"A fachada do nosso escritório ficou espetacular. A Vitrum Glass entregou no prazo e com qualidade superior. Já indicamos para diversos clientes."</p>
+            <div class="test-author">
+              <div class="test-avatar" style="background: linear-gradient(135deg,#5a8a9f,#2a5a6f)">RC</div>
+              <div>
+                <strong>Ricardo Costa</strong>
+                <span>CEO — Costa Construtora</span>
+              </div>
+              <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"Precisava de uma solução especial para minha área gourmet. A equipe foi atenciosa, sugeriu opções incríveis e o resultado transformou completamente o espaço."</p>
+            <div class="test-author">
+              <div class="test-avatar" style="background: linear-gradient(135deg,#9f7a5a,#6a4a2a)">LP</div>
+              <div>
+                <strong>Luiza Pereira</strong>
+                <span>Designer de Interiores</span>
+              </div>
+              <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"Excelente atendimento do início ao fim. A porta pivotante de vidro que instalaram é simplesmente deslumbrante. Superou todas as minhas expectativas."</p>
+            <div class="test-author">
+              <div class="test-avatar" style="background: linear-gradient(135deg,#7a9f5a,#4a6a2a)">MF</div>
+              <div>
+                <strong>Marcos Ferreira</strong>
+                <span>Engenheiro Civil</span>
+              </div>
+              <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+
+        </div>
+        <div class="test-controls">
+          <button class="test-btn" id="testPrev"><i class="fas fa-chevron-left"></i></button>
+          <div class="test-dots" id="testDots"></div>
+          <button class="test-btn" id="testNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS ── -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Como trabalhamos</p>
+        <h2 class="section-title">Nosso <em>Processo</em></h2>
+        <p class="section-desc">Do primeiro contato à entrega final, cada etapa pensada para sua satisfação.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-line"></div>
+
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <div class="step-bubble"><i class="fas fa-comments"></i></div>
+          <div class="step-content">
+            <h4>Consulta Inicial</h4>
+            <p>Entendemos suas necessidades, estilo e orçamento em uma conversa sem compromisso.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <div class="step-bubble"><i class="fas fa-ruler"></i></div>
+          <div class="step-content">
+            <h4>Visita Técnica</h4>
+            <p>Nossa equipe vai até seu projeto para medir com precisão e avaliar as melhores soluções.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <div class="step-bubble"><i class="fas fa-file-invoice"></i></div>
+          <div class="step-content">
+            <h4>Orçamento Detalhado</h4>
+            <p>Apresentamos proposta transparente com materiais, prazos e valores sem surpresas.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <div class="step-bubble"><i class="fas fa-industry"></i></div>
+          <div class="step-content">
+            <h4>Produção Premium</h4>
+            <p>Fabricação dos vidros com equipamentos de última geração e controle de qualidade rigoroso.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">05</div>
+          <div class="step-bubble"><i class="fas fa-hard-hat"></i></div>
+          <div class="step-content">
+            <h4>Instalação Especializada</h4>
+            <p>Equipe técnica certificada realiza a instalação com precisão e cuidado máximos.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">06</div>
+          <div class="step-bubble"><i class="fas fa-check-circle"></i></div>
+          <div class="step-content">
+            <h4>Entrega com Garantia</h4>
+            <p>Inspeção final, limpeza do espaço e entrega do certificado de garantia de 5 anos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="section cta-section" id="contact">
+    <div class="cta-particles" id="ctaParticles"></div>
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-badge">
+          <i class="fas fa-gem"></i> Orçamento Gratuito
+        </div>
+        <h2 class="cta-title">Pronto para transformar<br/> seu <em>espaço</em>?</h2>
+        <p class="cta-sub">Fale conosco agora e receba uma proposta personalizada sem custo.</p>
+
+        <form class="cta-form" id="ctaForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="nome" placeholder="Seu nome" required />
+              <label for="nome">Seu nome</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="fone" placeholder="Telefone / WhatsApp" required />
+              <label for="fone">Telefone / WhatsApp</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Seu e-mail" required />
+              <label for="email">Seu e-mail</label>
+            </div>
+            <div class="form-group">
+              <select id="servico">
+                <option value="" disabled selected>Tipo de serviço</option>
+                <option>Box de Banheiro</option>
+                <option>Fachada / Sacada</option>
+                <option>Porta ou Janela</option>
+                <option>Cobertura em Vidro</option>
+                <option>Espelhos</option>
+                <option>Vidro Jateado</option>
+                <option>Outro</option>
+              </select>
+              <label for="servico">Tipo de serviço</label>
+            </div>
+          </div>
+          <div class="form-group full">
+            <textarea id="mensagem" rows="3" placeholder="Descreva seu projeto (opcional)"></textarea>
+            <label for="mensagem">Mensagem (opcional)</label>
+          </div>
+          <button type="submit" class="btn-submit">
+            <span>Enviar Solicitação</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <div class="cta-contacts">
+          <a href="tel:+5511999999999" class="cta-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>(11) 99999-9999</span>
+          </a>
+          <a href="https://wa.me/5511999999999" class="cta-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="mailto:contato@vitrumglass.com.br" class="cta-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>contato@vitrumglass.com.br</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="nav-logo" style="margin-bottom:1rem; display:inline-flex;">
+              <svg viewBox="0 0 40 40" class="logo-icon">
+                <polygon points="20,2 38,34 2,34" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+                <polygon points="20,10 32,30 8,30" fill="rgba(201,169,110,0.15)" stroke="rgba(201,169,110,0.5)" stroke-width="0.8"/>
+              </svg>
+              <span class="logo-text">VITRUM <em>GLASS</em></span>
+            </a>
+            <p>Excelência em vidraçaria de alto padrão desde 2009. Transformamos espaços com elegância, precisão e sofisticação.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Serviços</h5>
+            <ul>
+              <li><a href="#services">Box de Banheiro</a></li>
+              <li><a href="#services">Fachadas em Vidro</a></li>
+              <li><a href="#services">Portas e Janelas</a></li>
+              <li><a href="#services">Coberturas</a></li>
+              <li><a href="#services">Espelhos</a></li>
+              <li><a href="#services">Vidro Jateado</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Empresa</h5>
+            <ul>
+              <li><a href="#">Sobre Nós</a></li>
+              <li><a href="#portfolio">Portfólio</a></li>
+              <li><a href="#testimonials">Depoimentos</a></li>
+              <li><a href="#process">Como Trabalhamos</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Contato</h5>
+            <ul class="footer-contact-list">
+              <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 — São Paulo, SP</li>
+              <li><i class="fas fa-phone-alt"></i> (11) 99999-9999</li>
+              <li><i class="fab fa-whatsapp"></i> WhatsApp 24h</li>
+              <li><i class="fas fa-envelope"></i> contato@vitrumglass.com.br</li>
+              <li><i class="fas fa-clock"></i> Seg–Sex: 8h às 18h</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 Vitrum Glass. Todos os direitos reservados.</p>
+        <p>Feito com <i class="fas fa-heart" style="color:#C9A96E"></i> e precisão.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- success toast -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span>Solicitação enviada com sucesso! Em breve entraremos em contato.</span>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
